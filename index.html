@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NorthBridge Bank — Secure Online Banking</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛</text></svg>" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       PAGE: LANDING
+  ════════════════════════════════════════════════ -->
+  <div id="page-landing" class="page active">
+
+    <!-- NAV -->
+    <nav class="nav">
+      <div class="nav-inner">
+        <div class="nav-brand">
+          <span class="nav-logo">🏛</span>
+          <span class="nav-name">NorthBridge<span class="nav-name-bold">Bank</span></span>
+        </div>
+        <div class="nav-links">
+          <a href="#" class="nav-link">Personal</a>
+          <a href="#" class="nav-link">Business</a>
+          <a href="#" class="nav-link">Mortgages</a>
+          <a href="#" class="nav-link">Investments</a>
+          <a href="#" class="nav-link">Help</a>
+        </div>
+        <div class="nav-actions">
+          <button class="btn btn-ghost btn-sm" onclick="showPage('login')">Sign In</button>
+          <button class="btn btn-primary btn-sm" onclick="showPage('login')">Open Account</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-badge">FDIC Insured · Member Since 1987</div>
+          <h1 class="hero-title">Banking built<br/>around <span class="hero-accent">your life.</span></h1>
+          <p class="hero-sub">Manage your money, pay bills, transfer funds, and invest — all from one secure platform trusted by over 2.4 million customers.</p>
+          <div class="hero-cta">
+            <button class="btn btn-primary btn-lg" onclick="showPage('login')">Sign In to Online Banking</button>
+            <button class="btn btn-outline btn-lg" onclick="showPage('login')">Open a Free Account</button>
+          </div>
+          <div class="hero-trust">
+            <span class="trust-item">🔒 256-bit SSL Encryption</span>
+            <span class="trust-item">🛡 Zero Liability Protection</span>
+            <span class="trust-item">📱 Mobile &amp; Web Access</span>
+          </div>
+        </div>
+        <div class="hero-card-wrap">
+          <div class="hero-card">
+            <div class="hc-chip">NORTHBRIDGE BANK</div>
+            <div class="hc-number">4242 •••• •••• 8819</div>
+            <div class="hc-row">
+              <div>
+                <div class="hc-label">CARD HOLDER</div>
+                <div class="hc-val">J. ANDERSON</div>
+              </div>
+              <div>
+                <div class="hc-label">EXPIRES</div>
+                <div class="hc-val">09/28</div>
+              </div>
+              <div class="hc-logo">VISA</div>
+            </div>
+          </div>
+          <div class="hero-card hero-card-back">
+            <div class="hc-chip">NORTHBRIDGE BANK</div>
+            <div class="hc-number">6011 •••• •••• 3374</div>
+            <div class="hc-row">
+              <div>
+                <div class="hc-label">CARD HOLDER</div>
+                <div class="hc-val">M. CHEN</div>
+              </div>
+              <div>
+                <div class="hc-label">EXPIRES</div>
+                <div class="hc-val">03/27</div>
+              </div>
+              <div class="hc-logo">MC</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES STRIP -->
+    <section class="features-strip">
+      <div class="features-inner">
+        <div class="feature-item">
+          <div class="feature-icon">💳</div>
+          <div class="feature-text">
+            <strong>Checking &amp; Savings</strong>
+            <span>No monthly fees. No minimums.</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📈</div>
+          <div class="feature-text">
+            <strong>4.75% APY</strong>
+            <span>High-yield savings accounts</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-text">
+            <strong>Instant Transfers</strong>
+            <span>Send money in seconds</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🔐</div>
+          <div class="feature-text">
+            <strong>Bank-Grade Security</strong>
+            <span>Multi-factor authentication</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products">
+      <div class="products-inner">
+        <h2 class="section-title">Everything you need, in one place</h2>
+        <p class="section-sub">From everyday checking to long-term investments, NorthBridge has the right account for every stage of life.</p>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-icon">🏦</div>
+            <h3>Everyday Checking</h3>
+            <p>No fees, no minimums. Free debit card, mobile check deposit, and access to 55,000+ ATMs nationwide.</p>
+            <a href="#" class="product-link" onclick="showPage('login'); return false;">Learn more →</a>
+          </div>
+          <div class="product-card product-card-featured">
+            <div class="product-badge">Most Popular</div>
+            <div class="product-icon">💰</div>
+            <h3>High-Yield Savings</h3>
+            <p>Earn 4.75% APY — 10x the national average. FDIC insured up to $250,000. No lock-in periods.</p>
+            <a href="#" class="product-link" onclick="showPage('login'); return false;">Learn more →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-icon">🏠</div>
+            <h3>Home Mortgages</h3>
+            <p>Competitive rates starting at 6.49% APR. Pre-approval in minutes. Dedicated loan officers available 24/7.</p>
+            <a href="#" class="product-link" onclick="showPage('login'); return false;">Learn more →</a>
+          </div>
+          <div class="product-card">
+            <div class="product-icon">📊</div>
+            <h3>Investment Accounts</h3>
+            <p>Commission-free trading, managed portfolios, and retirement accounts. Start investing with as little as $1.</p>
+            <a href="#" class="product-link" onclick="showPage('login'); return false;">Learn more →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="testimonials-inner">
+        <h2 class="section-title">Trusted by millions</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Switched from my old bank two years ago and never looked back. The app is fast, transfers are instant, and customer support actually picks up."</p>
+            <div class="testimonial-author">— Sarah K., Chicago IL</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"The high-yield savings rate is unbeatable. I moved my emergency fund here and I'm earning more in a month than I did all year at my previous bank."</p>
+            <div class="testimonial-author">— Marcus T., Austin TX</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>"Running a small business is stressful enough. NorthBridge makes payroll, invoicing, and expense tracking seamless. Highly recommend the business tier."</p>
+            <div class="testimonial-author">— Priya M., Seattle WA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY SECTION -->
+    <section class="security-section">
+      <div class="security-inner">
+        <div class="security-text">
+          <h2>Your security is our top priority</h2>
+          <p>NorthBridge uses the same encryption standards as the world's largest financial institutions. Every transaction is monitored in real time for fraud, and your deposits are FDIC insured up to $250,000.</p>
+          <ul class="security-list">
+            <li>✓ 256-bit AES encryption in transit and at rest</li>
+            <li>✓ Biometric and hardware token MFA</li>
+            <li>✓ Real-time fraud monitoring &amp; alerts</li>
+            <li>✓ FDIC insured · NCUA member</li>
+            <li>✓ SOC 2 Type II certified infrastructure</li>
+          </ul>
+        </div>
+        <div class="security-badges">
+          <div class="sec-badge">🏛<br/><strong>FDIC</strong><br/><span>Insured</span></div>
+          <div class="sec-badge">🔒<br/><strong>SSL</strong><br/><span>256-bit</span></div>
+          <div class="sec-badge">🛡<br/><strong>SOC 2</strong><br/><span>Certified</span></div>
+          <div class="sec-badge">📋<br/><strong>PCI DSS</strong><br/><span>Compliant</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="nav-logo">🏛</span>
+          <span class="nav-name">NorthBridge<span class="nav-name-bold">Bank</span></span>
+          <p>Member FDIC. Equal Housing Lender. © 2024 NorthBridge Bank, N.A. All rights reserved.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <strong>Personal</strong>
+            <a href="#">Checking</a>
+            <a href="#">Savings</a>
+            <a href="#">Credit Cards</a>
+            <a href="#">Loans</a>
+          </div>
+          <div class="footer-col">
+            <strong>Business</strong>
+            <a href="#">Business Checking</a>
+            <a href="#">Merchant Services</a>
+            <a href="#">Business Loans</a>
+            <a href="#">Payroll</a>
+          </div>
+          <div class="footer-col">
+            <strong>Support</strong>
+            <a href="#">Help Center</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Locations &amp; ATMs</a>
+            <a href="#">Security Center</a>
+          </div>
+          <div class="footer-col">
+            <strong>Company</strong>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Investor Relations</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p>NorthBridge Bank, N.A. · 1 Financial Plaza, Suite 800, New York, NY 10004 · Routing #021000021</p>
+        <p>APY rates accurate as of today. Rates subject to change. See account terms for details. NMLS #399801.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       PAGE: LOGIN
+  ════════════════════════════════════════════════ -->
+  <div id="page-login" class="page">
+
+    <nav class="nav nav-minimal">
+      <div class="nav-inner">
+        <div class="nav-brand" style="cursor:pointer" onclick="showPage('landing')">
+          <span class="nav-logo">🏛</span>
+          <span class="nav-name">NorthBridge<span class="nav-name-bold">Bank</span></span>
+        </div>
+        <div class="nav-actions">
+          <a href="#" class="nav-link-sm" onclick="showPage('landing'); return false;">← Back to homepage</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="login-wrapper">
+      <div class="login-card">
+        <div class="brand">
+          <div class="brand-icon">🏛</div>
+          <h1 class="brand-name">Online Banking</h1>
+          <span class="brand-sub">Sign in to your account</span>
+        </div>
+
+        <div class="field-group">
+          <label for="username">Username or Email</label>
+          <input type="text" id="username" placeholder="Enter your username" autocomplete="username" />
+        </div>
+
+        <div class="field-group">
+          <label for="password">
+            Password
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </label>
+          <div class="input-wrap">
+            <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password" />
+            <button class="input-toggle" onclick="togglePassword()" type="button" tabindex="-1">👁</button>
+          </div>
+        </div>
+
+        <div class="remember-row">
+          <label class="checkbox-label">
+            <input type="checkbox" id="remember-me" />
+            <span>Remember this device</span>
+          </label>
+        </div>
+
+        <button id="btn-login" class="btn btn-primary btn-full" onclick="handleLogin()">
+          Sign In Securely
+        </button>
+
+        <div class="login-divider"><span>or</span></div>
+
+        <button class="btn btn-outline btn-full" onclick="showPage('login')">
+          Use One-Time Passcode
+        </button>
+
+        <div class="login-footer-links">
+          <a href="#">Enroll in Online Banking</a>
+          <span>·</span>
+          <a href="#">Find a Branch</a>
+          <span>·</span>
+          <a href="#">Contact Support</a>
+        </div>
+      </div>
+
+      <div class="login-security-note">
+        <span>🔒</span>
+        <span>Your connection is encrypted with 256-bit SSL. NorthBridge will never ask for your full password by phone or email.</span>
+      </div>
+    </div>
+
+    <div class="login-page-footer">
+      <p>© 2024 NorthBridge Bank, N.A. · Member FDIC · <a href="#">Privacy Policy</a> · <a href="#">Terms of Use</a> · <a href="#">Accessibility</a></p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       PAGE: DASHBOARD
+  ════════════════════════════════════════════════ -->
+  <div id="page-dashboard" class="page">
+
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <span class="nav-logo">🏛</span>
+        <span class="brand-name-sm">NorthBridge<strong>Bank</strong></span>
+      </div>
+      <nav class="topbar-nav">
+        <a href="#" class="topbar-nav-link active">Accounts</a>
+        <a href="#" class="topbar-nav-link">Transfers</a>
+        <a href="#" class="topbar-nav-link">Pay Bills</a>
+        <a href="#" class="topbar-nav-link">Investments</a>
+        <a href="#" class="topbar-nav-link">Messages</a>
+      </nav>
+      <div class="topbar-right">
+        <button class="topbar-icon-btn" title="Notifications">🔔</button>
+        <button class="topbar-icon-btn" title="Settings">⚙️</button>
+        <div class="topbar-user-menu">
+          <div class="topbar-avatar" id="topbar-avatar">JA</div>
+          <div class="topbar-user-info">
+            <span id="topbar-user" class="topbar-username">J. Anderson</span>
+            <span class="topbar-account-type">Premier Checking</span>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-sm" onclick="handleLogout()">Sign Out</button>
+      </div>
+    </header>
+
+    <main class="dashboard">
+
+      <!-- GREETING -->
+      <div class="dashboard-greeting">
+        <div>
+          <h1 class="greeting-title">Good morning, <span id="greeting-name">James</span>.</h1>
+          <p class="greeting-sub">Last login: Today at 8:42 AM · San Francisco, CA · Chrome on macOS</p>
+        </div>
+        <div class="greeting-actions">
+          <button class="btn btn-primary btn-sm">+ New Transfer</button>
+          <button class="btn btn-ghost btn-sm">Pay a Bill</button>
+        </div>
+      </div>
+
+      <!-- ACCOUNT CARDS ROW -->
+      <section class="accounts-row">
+        <div class="account-tile account-tile-primary">
+          <div class="at-header">
+            <span class="at-type">Premier Checking</span>
+            <span class="at-badge">●&nbsp;Active</span>
+          </div>
+          <div class="at-number">••••&nbsp;••••&nbsp;••••&nbsp;4242</div>
+          <div class="at-balance-label">Available Balance</div>
+          <div class="at-balance" id="balance-display">$24,819.43</div>
+          <div class="at-footer">
+            <span>Routing: 021000021</span>
+            <span>Acct: ••••8819</span>
+          </div>
+        </div>
+        <div class="account-tile account-tile-savings">
+          <div class="at-header">
+            <span class="at-type">High-Yield Savings</span>
+            <span class="at-apy">4.75% APY</span>
+          </div>
+          <div class="at-number">••••&nbsp;••••&nbsp;••••&nbsp;7731</div>
+          <div class="at-balance-label">Current Balance</div>
+          <div class="at-balance">$51,200.00</div>
+          <div class="at-footer">
+            <span>Interest posts monthly</span>
+            <span>Acct: ••••7731</span>
+          </div>
+        </div>
+        <div class="account-tile account-tile-credit">
+          <div class="at-header">
+            <span class="at-type">Platinum Rewards Card</span>
+            <span class="at-badge at-badge-credit">Visa</span>
+          </div>
+          <div class="at-number">4242 •••• •••• 8819</div>
+          <div class="at-balance-label">Current Balance</div>
+          <div class="at-balance at-balance-credit">-$1,247.88</div>
+          <div class="at-footer">
+            <span>Limit: $15,000</span>
+            <span>Due: Dec 15</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK ACTIONS -->
+      <section class="quick-actions">
+        <button class="qa-btn">
+          <span class="qa-icon">↗</span>
+          <span>Send Money</span>
+        </button>
+        <button class="qa-btn">
+          <span class="qa-icon">↙</span>
+          <span>Request Money</span>
+        </button>
+        <button class="qa-btn">
+          <span class="qa-icon">📄</span>
+          <span>Pay Bills</span>
+        </button>
+        <button class="qa-btn">
+          <span class="qa-icon">📱</span>
+          <span>Mobile Deposit</span>
+        </button>
+        <button class="qa-btn">
+          <span class="qa-icon">🏧</span>
+          <span>Find ATM</span>
+        </button>
+        <button class="qa-btn" onclick="loadTransactions()">
+          <span class="qa-icon">🔄</span>
+          <span>Refresh</span>
+        </button>
+      </section>
+
+      <!-- TRANSACTIONS -->
+      <section class="section-transactions">
+        <div class="transactions-header">
+          <div>
+            <h2>Recent Transactions</h2>
+            <p class="tx-subhead">Premier Checking ••••4242</p>
+          </div>
+          <div class="tx-actions">
+            <select class="tx-filter">
+              <option>All Transactions</option>
+              <option>Debits</option>
+              <option>Credits</option>
+              <option>Pending</option>
+            </select>
+            <button id="btn-load" class="btn btn-primary btn-sm" onclick="loadTransactions()">
+              Load Transactions
+            </button>
+            <button class="btn btn-ghost btn-sm" onclick="clearTransactions()">Clear</button>
+          </div>
+        </div>
+
+        <!-- STATUS MESSAGE -->
+        <div id="tx-status" class="tx-status hidden"></div>
+
+        <!-- NETWORK LOG (hidden in UI, visible in DevTools) -->
+        <div id="network-log" class="network-log hidden">
+          <div class="log-header">
+            <span>API Response</span>
+            <span id="log-status-badge" class="log-badge"></span>
+          </div>
+          <div id="log-content" class="log-content"></div>
+        </div>
+
+        <!-- TRANSACTION TABLE -->
+        <div id="tx-container" class="tx-table-wrapper hidden">
+          <table class="tx-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Category</th>
+                <th>Amount</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="tx-body"></tbody>
+          </table>
+        </div>
+
+        <div id="tx-empty" class="tx-empty">
+          <div class="tx-empty-icon">📋</div>
+          <p>No transactions to display.</p>
+          <p>Click <strong>Load Transactions</strong> to fetch your recent activity.</p>
+        </div>
+      </section>
+
+      <!-- SPENDING SUMMARY -->
+      <section class="spending-summary">
+        <div class="ss-card">
+          <h3>Monthly Spending</h3>
+          <div class="ss-month">November 2024</div>
+          <div class="ss-bars">
+            <div class="ss-bar-row">
+              <span class="ss-label">Dining</span>
+              <div class="ss-bar-track"><div class="ss-bar" style="width:72%"></div></div>
+              <span class="ss-amount">$432</span>
+            </div>
+            <div class="ss-bar-row">
+              <span class="ss-label">Shopping</span>
+              <div class="ss-bar-track"><div class="ss-bar ss-bar-blue" style="width:55%"></div></div>
+              <span class="ss-amount">$328</span>
+            </div>
+            <div class="ss-bar-row">
+              <span class="ss-label">Transport</span>
+              <div class="ss-bar-track"><div class="ss-bar ss-bar-purple" style="width:38%"></div></div>
+              <span class="ss-amount">$227</span>
+            </div>
+            <div class="ss-bar-row">
+              <span class="ss-label">Utilities</span>
+              <div class="ss-bar-track"><div class="ss-bar ss-bar-yellow" style="width:25%"></div></div>
+              <span class="ss-amount">$148</span>
+            </div>
+            <div class="ss-bar-row">
+              <span class="ss-label">Other</span>
+              <div class="ss-bar-track"><div class="ss-bar ss-bar-muted" style="width:18%"></div></div>
+              <span class="ss-amount">$109</span>
+            </div>
+          </div>
+        </div>
+        <div class="ss-card">
+          <h3>Account Summary</h3>
+          <div class="ss-month">This Month</div>
+          <div class="ss-stat-grid">
+            <div class="ss-stat">
+              <span class="ss-stat-label">Total Deposits</span>
+              <span class="ss-stat-val credit">+$6,200.00</span>
+            </div>
+            <div class="ss-stat">
+              <span class="ss-stat-label">Total Withdrawals</span>
+              <span class="ss-stat-val debit">-$1,244.00</span>
+            </div>
+            <div class="ss-stat">
+              <span class="ss-stat-label">Pending Transactions</span>
+              <span class="ss-stat-val">3</span>
+            </div>
+            <div class="ss-stat">
+              <span class="ss-stat-label">Interest Earned</span>
+              <span class="ss-stat-val credit">+$202.50</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- DASHBOARD FOOTER -->
+    <footer class="dash-footer">
+      <p>© 2024 NorthBridge Bank, N.A. · Member FDIC · Equal Housing Lender · <a href="#">Privacy</a> · <a href="#">Security</a> · <a href="#">Terms</a></p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
